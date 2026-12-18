@@ -1,0 +1,21 @@
+name: SpawnerSilkTouch
+version: 1.0.0
+main: ru.spawnersilktouch.SpawnerSilkTouch
+api-version: '26.4'
+author: YourName
+description: Добыча спавнеров с сохранением типа моба через Silk Touch.
+
+commands:
+  spawnersilktouch:
+    description: Административная команда SpawnerSilkTouch
+    usage: /spawnersilktouch reload
+    permission: spawnersilktouch.admin
+    permission-message: "§cУ вас нет прав."
+
+permissions:
+  spawnersilktouch.admin:
+    description: Доступ к административной команде
+    default: op
+  spawnersilktouch.use:
+    description: Разрешение на использование механики
+    default: true
