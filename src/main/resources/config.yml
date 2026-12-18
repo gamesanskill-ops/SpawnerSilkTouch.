@@ -1,0 +1,10 @@
+settings:
+  enabled: true
+  require-silk-touch: true
+  drop-to-inventory: true
+  preserve-spawner-type: true
+  drop-on-full-inventory: true
+messages:
+  prefix: "&8[&bSpawnerSilkTouch&8] "
+  no-permission: "&cУ вас нет прав."
+  reloaded: "&aКонфигурация перезагружена."
